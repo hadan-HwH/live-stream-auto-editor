@@ -1,0 +1,35 @@
+{
+  "name": "live-stream-auto-editor",
+  "productName": "라이브 방송 자동 편집기",
+  "version": "0.0.1",
+  "private": true,
+  "description": "라이브 방송 다시보기에서 반응이 몰린 장면을 찾아 숏츠로 편집하는 데스크톱 프로그램",
+  "main": "out/main/index.js",
+  "scripts": {
+    "postinstall": "install-electron",
+    "start": "electron-vite preview",
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --project unit",
+    "test:app": "electron-vite build && vitest run --project app",
+    "format": "prettier --write \"src/**/*.{ts,tsx,css,html}\" \"__tests__/**/*.ts\" \"*.{mts,json}\""
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "electron": "45.8.2",
+    "electron-vite": "6.0.0",
+    "playwright-core": "1.66.1",
+    "prettier": "3.10.3",
+    "typescript": "7.1.2",
+    "vite": "8.4.5",
+    "vitest": "5.1.2"
+  }
+}
